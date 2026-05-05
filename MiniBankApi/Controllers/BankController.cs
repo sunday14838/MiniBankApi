@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using MiniBankApi.DTOs;
 using MiniBankApi.Interfaces;
@@ -7,6 +8,7 @@ namespace MiniBankApi.Controllers
 {
     [Route("api/accounts")]
     [ApiController]
+    [Authorize]
     public class BankController : ControllerBase
     {
         private readonly IBankService _service;

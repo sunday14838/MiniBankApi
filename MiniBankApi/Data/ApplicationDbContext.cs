@@ -13,5 +13,7 @@ namespace MiniBankApi.Data
 
         public DbSet<Transaction> Transactions { get; set; }
 
+        public DbSet<AppUser> Users { get; set; }
+
     }
 }
