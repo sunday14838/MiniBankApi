@@ -90,9 +90,10 @@ namespace MiniBankApi
 
             builder.Services.AddScoped<IBankService,BankService>();
 
-            builder.Services.AddScoped<PasswordService>();
-
-            builder.Services.AddScoped<JwtService>();
+            builder.Services.AddScoped<IPasswordService, PasswordService>();
+            builder.Services.AddScoped<IJwtService, JwtService>();
+            builder.Services.AddScoped<IUserRepository, UserRepository>();
+            builder.Services.AddScoped<IAuthService, AuthService>();
 
             var app = builder.Build();
 

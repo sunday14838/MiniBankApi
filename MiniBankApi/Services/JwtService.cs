@@ -1,4 +1,5 @@
 ﻿using Microsoft.IdentityModel.Tokens;
+using MiniBankApi.Interfaces;
 using MiniBankApi.Models;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
@@ -6,7 +7,7 @@ using System.Text;
 
 namespace MiniBankApi.Services
 {
-    public class JwtService
+    public class JwtService : IJwtService
     {
         public string GenerateToken( AppUser user, IConfiguration config)
         {

@@ -1,9 +1,10 @@
 ﻿using Microsoft.AspNetCore.Identity;
+using MiniBankApi.Interfaces;
 using MiniBankApi.Models;
 
 namespace MiniBankApi.Services
 {
-    public class PasswordService
+    public class PasswordService : IPasswordService
     {
         private readonly PasswordHasher<AppUser> _hasher = new();
 
